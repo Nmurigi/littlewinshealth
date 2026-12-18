@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Diabetes Plate Method: What to Put on Your Plate at Every Meal | Little Wins Health</title>
+<meta name="description" content="The diabetes plate method fills half your plate with vegetables and splits the rest between protein and carbs. Here&#x27;s what goes where and what studies show.">
+<style>
+  :root{
+    --green:#2E5941;--green-deep:#1E3C2C;--cream:#FBFAF5;--apricot:#F2A65A;
+    --plum:#5B3A54;--ink:#26302B;--mute:#6B7A72;--line:#E4E6DF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{font-size:17px;}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.75;}
+  .ui{font-family:'Segoe UI',system-ui,sans-serif;}
+  nav{background:var(--cream);border-bottom:1px solid var(--line);padding:16px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;position:sticky;top:0;z-index:40;}
+  .brand{font-size:1.35rem;font-weight:700;color:var(--green-deep);text-decoration:none;font-family:Georgia,serif;}
+  .brand span{color:var(--apricot);}
+  .nav-links{display:flex;gap:22px;list-style:none;flex-wrap:wrap;}
+  .nav-links a{text-decoration:none;color:var(--ink);font-size:.9rem;}
+  .nav-links a:hover{color:var(--green);text-decoration:underline;}
+  .nav-links a.active{color:var(--green);font-weight:700;border-bottom:2px solid var(--apricot);padding-bottom:2px;}
+  article{max-width:720px;width:100%;padding:44px 5% 20px;}
+  .hero-img{width:100%;height:auto;border-radius:14px;display:block;margin-bottom:24px;}
+  .cat-label{font-family:'Segoe UI',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--apricot);}
+  h1{font-size:clamp(1.7rem,4vw,2.4rem);color:var(--green-deep);line-height:1.2;margin:10px 0 14px;}
+  .meta{font-family:'Segoe UI',sans-serif;font-size:.82rem;color:var(--mute);margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--line);}
+  h2{color:var(--green-deep);font-size:1.5rem;margin:46px 0 14px;padding-top:8px;}
+  h3{color:var(--green-deep);font-size:1.38rem;margin:40px 0 12px;}
+  p{margin-bottom:18px;font-size:1.03rem;}
+  strong{color:var(--green-deep);}
+  article ul li,article ol li{margin-bottom:8px;font-size:1.02rem;}
+  article>ul,article>ul{margin:0 0 18px 22px;}
+  a.ref{color:var(--green);text-decoration:underline;text-decoration-color:#B9CcBF;text-underline-offset:2px;}
+  a.ref:hover{text-decoration-color:var(--green);}
+  a.ilink{color:var(--green);text-decoration:underline;text-decoration-color:#B9CcBF;text-underline-offset:2px;}
+  a.ilink:hover{text-decoration-color:var(--green);}
+  .quick{background:#EDF3EE;border-left:4px solid var(--green);padding:20px 22px;border-radius:0 12px 12px 0;margin:22px 0;}
+  .quick p{margin-bottom:14px;}
+  .quick p:last-child{margin-bottom:0;}
+  .qa-label{font-family:'Segoe UI',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:8px;}
+  .quick .ataglance{font-family:'Segoe UI',sans-serif;font-weight:700;font-size:.9rem;color:var(--green-deep);margin-bottom:8px;}
+  .quick ul{margin:0 0 0 20px;}
+  .quick li{margin-bottom:7px;font-size:.98rem;}
+  /* EVIDENCE BADGE */
+  .ev{margin:0 0 14px;}
+  .badge{display:inline-flex;align-items:center;gap:7px;font-family:'Segoe UI',sans-serif;font-size:.76rem;font-weight:700;padding:5px 13px;border-radius:999px;}
+  .badge .dot{width:9px;height:9px;border-radius:50%;display:inline-block;}
+  .badge.strong{background:#E4F0E8;color:#2E5941;}
+  .badge.strong .dot{background:#2E9E5B;}
+  .badge.moderate{background:#FBF1DD;color:#9A6A22;}
+  .badge.moderate .dot{background:#E0A62F;}
+  .badge.emerging{background:#E5EDF4;color:#3A5A78;}
+  .badge.emerging .dot{background:#4A83C4;}
+  figure{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;margin:28px 0;}
+  .fig-title{font-family:'Segoe UI',sans-serif;font-weight:700;font-size:.98rem;color:var(--green-deep);margin-bottom:6px;text-align:center;}
+  .fig-sub{font-family:'Segoe UI',sans-serif;font-size:.82rem;color:var(--mute);text-align:center;margin-bottom:16px;}
+  .chart-svg{width:100%;height:auto;display:block;}
+  .legend{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:14px;font-family:'Segoe UI',sans-serif;font-size:.8rem;color:var(--mute);}
+  .legend span{display:inline-flex;align-items:center;gap:7px;}
+  .swatch{width:14px;height:14px;border-radius:3px;display:inline-block;}
+  figcaption{font-family:'Segoe UI',sans-serif;font-size:.8rem;color:var(--mute);margin-top:14px;text-align:center;line-height:1.5;}
+  .table-wrap{overflow-x:auto;margin:26px 0;}
+  table{width:100%;border-collapse:collapse;font-family:'Segoe UI',sans-serif;font-size:.92rem;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  caption{font-family:'Segoe UI',sans-serif;font-weight:700;color:var(--green-deep);text-align:left;padding:14px 16px 10px;font-size:1rem;}
+  th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);}
+  th{background:var(--green);color:#fff;font-weight:700;font-size:.85rem;}
+  td:first-child{font-weight:700;}
+  tr:last-child td{border-bottom:none;}
+  tr:nth-child(even) td{background:#F6F8F4;}
+  .tip{background:#FBF3E7;border:1px solid #EFD9B8;border-radius:12px;padding:18px 20px;margin:26px 0;}
+  .tip .tip-head{font-family:'Segoe UI',sans-serif;font-weight:700;color:#9A6A22;font-size:.95rem;margin-bottom:6px;}
+  .tip p{margin-bottom:0;font-size:.98rem;}
+  .fact{background:#EDF3EE;border-left:4px solid var(--green);border-radius:0 10px 10px 0;padding:12px 18px;margin:0 0 14px;}
+  .fact .fact-label{font-family:'Segoe UI',sans-serif;font-weight:700;color:var(--apricot);font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:4px;}
+  .fact .fact-text{font-family:'Segoe UI',sans-serif;font-weight:600;color:var(--green-deep);font-size:1rem;line-height:1.6;}
+  .faq-open{margin:22px 0;}
+  .faq-item{border-bottom:1px solid var(--line);padding:18px 0;}
+  .faq-item:first-child{padding-top:4px;}
+  .faq-item:last-child{border-bottom:none;}
+  .faq-q{font-family:'Segoe UI',sans-serif;font-weight:700;color:var(--green-deep);font-size:1.2rem;margin:0 0 8px;}
+  .faq-a p{margin-bottom:12px;}
+  .faq-a p:last-child{margin-bottom:0;}
+  .faq-a ul{margin:4px 0 12px 20px;}
+  .faq-a li{margin-bottom:5px;font-size:1rem;}
+  ul.refs{font-family:'Segoe UI',sans-serif;font-size:.9rem;margin-left:20px;}
+  ul.refs li{margin-bottom:8px;}
+  ul.refs a{color:var(--green);}
+  .disclaim{font-family:'Segoe UI',sans-serif;font-size:.8rem;color:var(--mute);border-top:1px solid var(--line);margin-top:36px;padding-top:20px;}
+  .news{background:var(--green-deep);color:#fff;margin-top:48px;}
+  .news .inner{max-width:720px;margin:0 auto;padding:44px 5%;}
+  .news h2{color:#fff;margin-top:0;}
+  .news p{color:#BFD2C6;font-size:.95rem;}
+  .news form{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;}
+  .news input{flex:1;min-width:200px;padding:13px 16px;border-radius:999px;border:none;font-size:.95rem;font-family:'Segoe UI',sans-serif;}
+  .news input:focus{outline:3px solid var(--apricot);}
+  .news button{background:var(--apricot);color:var(--green-deep);border:none;padding:13px 26px;border-radius:999px;font-weight:700;font-family:'Segoe UI',sans-serif;cursor:pointer;}
+  .news button:hover{background:#E09540;}
+  footer{background:#fff;border-top:1px solid var(--line);padding:22px 5%;text-align:center;font-family:'Segoe UI',sans-serif;font-size:.8rem;color:var(--mute);}
+  article p{font-size:1.08rem;line-height:1.75;margin-bottom:22px;}
+  article h2{margin-top:44px;margin-bottom:16px;}
+  article ul{margin:0 0 22px;padding-left:22px;}
+  article ul li{font-size:1.07rem;line-height:1.7;margin-bottom:9px;}
+  article ul li,article ol li{font-size:1.07rem;}
+  article a{color:#2563EB;text-decoration:underline;text-decoration-color:#2563EB;text-underline-offset:2px;}
+  article a.ref,article a.ilink,article ul.refs a,article .srcline a,article figcaption a{color:#2563EB;text-decoration:underline;text-decoration-color:#2563EB;text-underline-offset:2px;}
+  html{scroll-behavior:smooth;}
+  h2{scroll-margin-top:88px;}
+  .layout{display:flex;justify-content:center;gap:40px;max-width:1080px;margin:0 auto;align-items:flex-start;}
+  .toc-side{position:sticky;top:88px;flex:0 0 216px;width:216px;padding-top:44px;max-height:calc(100vh - 104px);overflow-y:auto;}
+  .toc-side .toc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;}
+  .toc-title{font-family:'Segoe UI',sans-serif;font-weight:700;color:var(--green-deep);font-size:.8rem;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em;}
+  .toc ul,.toc-inline ul{list-style:none;margin:0;padding:0;}
+  .toc li,.toc-inline li{margin-bottom:9px;font-size:.95rem;line-height:1.4;font-family:'Segoe UI',sans-serif;}
+  .toc a,.toc-inline a{color:#2563EB;text-decoration:none;}
+  .toc a:hover,.toc-inline a:hover{text-decoration:underline;}
+  .toc-inline{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:24px 0;}
+  @media(max-width:1080px){
+    .layout{display:block;}
+    .toc-side{display:none;}
+    .toc-inline{display:block;}
+  }
+  .nav-links{display:flex;gap:20px;list-style:none;flex-wrap:wrap;align-items:center;}
+  .nav-links a{text-decoration:none;color:var(--ink);font-size:.9rem;font-family:'Segoe UI',sans-serif;font-weight:600;}
+  .nav-links a:hover,.nav-links a:focus{color:var(--green);text-decoration:underline;}
+  .nav-links .pill-group{display:flex;gap:10px;flex-wrap:wrap;}
+  .nav-links a.section{background:#EAF1EC;color:var(--green-deep);font-weight:600;padding:6px 14px;border-radius:999px;}
+  .nav-links a.section:hover,.nav-links a.section:focus{background:var(--green);color:#fff;text-decoration:none;}
+  footer{background:#fff;border-top:1px solid var(--line);padding:34px 5% 30px;text-align:center;font-family:'Segoe UI',sans-serif;color:var(--mute);}
+  .foot-social{display:flex;justify-content:center;gap:16px;margin-bottom:18px;}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#EAF1EC;color:var(--green-deep);transition:background .15s,color .15s;}
+  .foot-social a:hover{background:var(--green);color:#fff;}
+  .foot-social svg{width:19px;height:19px;}
+  .foot-links{font-size:.85rem;margin-bottom:12px;}
+  .foot-links a{color:var(--ink);text-decoration:none;margin:0 9px;}
+  .foot-links a:hover{color:var(--green);text-decoration:underline;}
+  .foot-fine{font-size:.78rem;color:var(--mute);max-width:60ch;margin:0 auto;line-height:1.5;}
+  figure.diagram{margin:30px 0;padding:0;}
+  figure.diagram svg{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#fff;}
+  figure.diagram figcaption{font-family:'Segoe UI',sans-serif;font-size:.9rem;color:var(--mute);margin-top:10px;text-align:center;}
+
+  .support{background:#FBF1F4;border:1px solid #E3C6D2;border-left:4px solid var(--plum);border-radius:0 12px 12px 0;padding:20px 22px;margin:30px 0;}
+  .support .support-head{font-family:'Segoe UI',sans-serif;font-weight:700;color:var(--plum);font-size:1rem;margin-bottom:8px;}
+  .support p{margin-bottom:0;font-size:1.02rem;}
+  .support strong{color:var(--plum);}
+</style>
+<style>
+  .content-img{width:100%;height:auto;border-radius:14px;display:block;margin:28px 0;}
+  .plan-table th:first-child,.plan-table td:first-child{white-space:nowrap;width:96px;}
+  .quick ul.takeaways{margin:10px 0 0;padding-left:20px;}
+  .quick ul.takeaways li{margin-bottom:8px;line-height:1.55;}
+  nav.toc-inline,nav.toc{position:static;z-index:auto;}
+  .tip p+p{margin-top:14px;}
+</style>
+<link rel="canonical" href="https://littlewinshealth.com/diabetes-plate-method.html">
+<style id="nav-layout">
+  /* Header: logo + section pills on top row, condition links below */
+  nav.ui{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;column-gap:28px;row-gap:12px;}
+  nav.ui .nav-links{display:contents;}
+  nav.ui .nav-links > li{display:block;order:2;}
+  nav.ui .brand{order:0;font-family:Georgia,serif;}
+  nav.ui .nav-links > li.pill-group{order:1;margin-left:auto;display:flex;gap:10px;flex-wrap:wrap;}
+  nav.ui::after{content:"";flex-basis:100%;height:0;order:1;}
+  @media(max-width:800px){nav.ui .nav-links > li.pill-group{margin-left:0;}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Diabetes Plate Method: What to Put on Your Plate at Every Meal", "description": "The diabetes plate method fills half your plate with vegetables and splits the rest between protein and carbs. Here's what goes where and what studies show.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "Little Wins Health"}, "publisher": {"@type": "Organization", "name": "Little Wins Health", "url": "https://littlewinshealth.com/"}, "mainEntityOfPage": "https://littlewinshealth.com/diabetes-plate-method.html", "articleSection": "Eating Well"}</script>
+<style>article ol{margin:0 0 22px;padding-left:24px;}article ol li{line-height:1.7;margin-bottom:12px;}</style>
+</head>
+<body>
+<nav class="ui">
+  <a class="brand" href="index.html">Little Wins<span> Health</span></a>
+  <ul class="nav-links">
+    <li><a href="diabetes.html">Diabetes and Blood Sugar</a></li>
+    <li><a href="womens-health.html">Women's Health</a></li>
+    <li><a href="weight-and-health.html">Weight and Health</a></li>
+    <li><a href="eating-well.html">Eating Well</a></li>
+    <li><a href="mental-health.html">Mental Health</a></li>
+    <li><a href="good-to-know.html">Health News and Guides</a></li>
+  </ul>
+</nav>
+<div class="layout">
+  <aside class="toc-side">
+    <nav class="toc" aria-label="Table of contents">
+      <p class="toc-title">What's in this guide</p>
+      <ul>
+        <li><a href="#what-is">What the plate method is</a></li>
+        <li><a href="#meals">Sample plate method meals</a></li>
+        <li><a href="#plate-size">What size plate to use</a></li>
+        <li><a href="#vegetables">Vegetables for half the plate</a></li>
+        <li><a href="#protein">Protein foods</a></li>
+        <li><a href="#carbs">Carb foods</a></li>
+        <li><a href="#drinks">What to drink</a></li>
+        <li><a href="#breakfast">Plate method at breakfast</a></li>
+        <li><a href="#fruit-dairy">Fruit and dairy</a></li>
+        <li><a href="#studies">What studies show</a></li>
+        <li><a href="#who">Who it's for</a></li>
+        <li><a href="#start">How to start</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <article>
+  <span class="cat-label">Eating Well</span>
+  <h1>The Diabetes Plate Method: What to Put on Your Plate at Every Meal</h1>
+  <img class="hero-img" src="diabetes-plate-method-hero.jpg" alt="A man in his late 30s serves a balanced dinner on a 9-inch plate using the diabetes plate method" width="1400" height="788">
+  <p class="meta">10 min read &middot; December 2026</p>
+
+  <nav class="toc-inline" aria-label="Table of contents">
+    <p class="toc-title">What's in this guide</p>
+    <ul>
+        <li><a href="#what-is">What the plate method is</a></li>
+        <li><a href="#meals">Sample plate method meals</a></li>
+        <li><a href="#plate-size">What size plate to use</a></li>
+        <li><a href="#vegetables">Vegetables for half the plate</a></li>
+        <li><a href="#protein">Protein foods</a></li>
+        <li><a href="#carbs">Carb foods</a></li>
+        <li><a href="#drinks">What to drink</a></li>
+        <li><a href="#breakfast">Plate method at breakfast</a></li>
+        <li><a href="#fruit-dairy">Fruit and dairy</a></li>
+        <li><a href="#studies">What studies show</a></li>
+        <li><a href="#who">Who it's for</a></li>
+        <li><a href="#start">How to start</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+  </nav>
+
+  <p>Your doctor says to watch what you eat, and it sounds simple enough until you're standing over dinner with a spoon of rice. Is that too much? Should the chicken be bigger, the rice smaller?</p>
+
+  <p>The diabetes plate method answers that without a calculator, a food scale or an app. It works for people with type 2 diabetes, prediabetes or anyone who wants more balanced meals, and you can use the plates already in your kitchen.</p>
+
+  <p>This guide covers what goes on each part of a diabetic plate, what plate size to use, how to make it work at breakfast, where fruit and dairy fit and what studies say about the plate method and A1C.</p>
+
+  <h2 id="what-is">What Is the Diabetes Plate Method?</h2>
+  <p>The diabetes plate method is a way to plan meals by looking at your plate instead of counting or weighing food. The <a class="ref" href="https://diabetes.org/food-and-fitness/food/planning-meals/create-your-plate/" target="_blank" rel="noopener">American Diabetes Association</a> recommends it, and all you need is a 9-inch plate.</p>
+
+  <p>Picture the plate split into three parts, one for each type of food:</p>
+  <ul>
+    <li><strong>Half:</strong> nonstarchy vegetables, such as cabbage, broccoli or green beans.</li>
+    <li><strong>One quarter:</strong> lean protein, such as chicken, fish or tofu.</li>
+    <li><strong>The last quarter:</strong> carb foods, such as brown rice, sweet potatoes or beans.</li>
+  </ul>
+
+  <p>A glass of water or another zero-calorie drink goes on the side.</p>
+
+  <p>You don't have to give up the meals you already eat. If chicken and rice is a regular dinner in your house, keep both and give each a quarter of the plate. Then fill the other half with sautéed cabbage or any nonstarchy vegetable you enjoy.</p>
+
+  <p>The plate is a starting point, not a carb count. Carb foods vary, so a quarter plate of rice and a quarter plate of beans won't have the same amount of carbs. If you count carbs, the food you choose still matters.</p>
+
+  <figure>
+    <p class="fig-title">How to Fill a Diabetic Plate</p>
+    <p class="fig-sub">The three sections of the diabetes plate method on a 9-inch plate</p>
+    <svg class="chart-svg" viewBox="0 0 700 380" role="img" aria-labelledby="pt pd"><title id="pt">The diabetes plate method</title><desc id="pd">A 9-inch plate with half nonstarchy vegetables, one quarter lean protein, one quarter carb foods, and a glass of water</desc>
+<circle cx="260" cy="190" r="165" fill="#F4F1EA" stroke="#D9DED6" stroke-width="6"/>
+<path d="M260 40 A150 150 0 0 0 260 340 Z" fill="#7FB77E"/>
+<path d="M260 190 L260 40 A150 150 0 0 1 410 190 Z" fill="#E9A15C"/>
+<path d="M260 190 L410 190 A150 150 0 0 1 260 340 Z" fill="#E6C86E"/>
+<line x1="260" y1="40" x2="260" y2="340" stroke="#fff" stroke-width="4"/><line x1="260" y1="190" x2="410" y2="190" stroke="#fff" stroke-width="4"/>
+<text x="185" y="180" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1E3A2B" text-anchor="middle">1/2</text>
+<text x="185" y="204" font-family="Segoe UI, sans-serif" font-size="15" fill="#1E3A2B" text-anchor="middle">Nonstarchy</text>
+<text x="185" y="222" font-family="Segoe UI, sans-serif" font-size="15" fill="#1E3A2B" text-anchor="middle">vegetables</text>
+<text x="318" y="125" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#3A2412" text-anchor="middle">1/4</text>
+<text x="318" y="146" font-family="Segoe UI, sans-serif" font-size="14" fill="#3A2412" text-anchor="middle">Lean protein</text>
+<text x="318" y="258" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#3A2B08" text-anchor="middle">1/4</text>
+<text x="318" y="279" font-family="Segoe UI, sans-serif" font-size="14" fill="#3A2B08" text-anchor="middle">Carb foods</text>
+<path d="M500 110 L580 110 L570 270 L510 270 Z" fill="#DDEEF6" stroke="#9CC4D8" stroke-width="3"/>
+<path d="M505 150 L575 150 L570 270 L510 270 Z" fill="#B9DCEC"/>
+<text x="540" y="300" font-family="Segoe UI, sans-serif" font-size="15" fill="#22302A" text-anchor="middle">Water or a</text>
+<text x="540" y="318" font-family="Segoe UI, sans-serif" font-size="15" fill="#22302A" text-anchor="middle">zero-calorie drink</text>
+<text x="260" y="372" font-family="Segoe UI, sans-serif" font-size="13" fill="#6B7A70" text-anchor="middle">9-inch plate</text></svg>
+    <figcaption>Source, American Diabetes Association.</figcaption>
+  </figure>
+
+  <h2 id="meals">What Do Diabetes Plate Method Meals Look Like?</h2>
+  <p>A diabetes plate method dinner looks like an ordinary meal with the proportions changed. The vegetables take up most of the space, and the starch shrinks to a side.</p>
+
+  <p>Here are four dinners you can make using the diabetes plate method:</p>
+  <ul>
+    <li><strong>Chicken with greens and sweet potato:</strong> Half the plate is collard greens cooked with yellow squash, a quarter is chicken and a quarter is half a roasted sweet potato. This one comes straight from the <a class="ref" href="https://diabetes.org/food-and-fitness/food/planning-meals/create-your-plate/" target="_blank" rel="noopener">ADA's sample plates</a>.</li>
+    <li><strong>Salmon, broccoli and quinoa:</strong> Roasted broccoli and asparagus fill half the plate, with a piece of baked salmon and a scoop of quinoa in the other two quarters.</li>
+    <li><strong>Tofu stir-fry with brown rice:</strong> Peppers, bok choy and mushrooms make up the vegetable half, with tofu as the protein and brown rice as the carb.</li>
+    <li><strong>Lean beef and lentils:</strong> A big green salad sits next to sliced sirloin and a portion of lentils.</li>
+  </ul>
+
+  <img class="content-img" src="plate-method-chicken-greens-sweet-potato.jpg" alt="A diabetic plate with collard greens and yellow squash, sliced chicken and half a roasted sweet potato" width="1100" height="733" loading="lazy">
+  <img class="content-img" src="plate-method-salmon-broccoli-quinoa.jpg" alt="A diabetes plate method dinner with roasted broccoli and asparagus, baked salmon and quinoa" width="1100" height="733" loading="lazy">
+
+  <p>Mixed dishes like stews, pasta and curries take a little more thought, because the food groups are blended together. A simple fix is to serve a smaller portion of the dish and fill the rest of the plate with a salad or cooked vegetables.</p>
+
+  <img class="content-img" src="plate-method-tofu-stir-fry.jpg" alt="A tofu stir-fry with peppers, bok choy and mushrooms next to brown rice on a diabetic plate" width="1100" height="733" loading="lazy">
+  <img class="content-img" src="plate-method-sirloin-lentils.jpg" alt="A diabetic plate with green salad, sliced sirloin and lentils" width="1100" height="733" loading="lazy">
+
+  <h2 id="plate-size">What Size Plate Is Best for the Diabetes Plate Method?</h2>
+  <img class="content-img" src="measuring-dinner-plate.jpg" alt="Hands measure a dinner plate with a ruler to check it is 9 inches across" width="1100" height="733" loading="lazy">
+  <p>The diabetes plate method is designed for a 9-inch plate, which the <a class="ref" href="https://www.cdc.gov/diabetes/healthy-eating/diabetes-meal-planning.html" target="_blank" rel="noopener">CDC describes</a> as about the length of a business envelope. Plate size matters because the method uses space on the plate to control portions. On a larger plate, the same split would give you bigger portions without you noticing.</p>
+
+  <p>Many dinner plates are bigger than 9 inches, so it's worth measuring yours with a ruler. If they're too big, you have two easy options:</p>
+  <ul>
+    <li>Use a smaller salad or dessert plate for your meals.</li>
+    <li>Treat the rim or the pattern inside the edge of a large plate as the border, and keep your food inside it.</li>
+  </ul>
+
+
+  <h2 id="vegetables">Which Vegetables Go on Half of a Diabetic Plate?</h2>
+  <img class="content-img" src="nonstarchy-vegetables.jpg" alt="Nonstarchy vegetables including broccoli, peppers, spinach, cabbage, green beans, mushrooms and tomatoes" width="1100" height="733" loading="lazy">
+  <p>Nonstarchy vegetables fill half of a diabetic plate. They're low in carbs and contain vitamins, minerals and fiber, and the <a class="ref" href="https://professional.diabetes.org/sites/dpro/files/2025-05/PE25-Plan-Your-Plate-FINAL-5-22-25.pdf" target="_blank" rel="noopener">ADA's Plan Your Plate guide</a> notes they may not raise your blood sugar.</p>
+
+  <p>Most vegetables count as nonstarchy, and the common choices include:</p>
+  <ul>
+    <li>Leafy greens, lettuce and spinach</li>
+    <li>Broccoli, cauliflower and cabbage</li>
+    <li>Green beans and asparagus</li>
+    <li>Peppers, tomatoes and mushrooms</li>
+    <li>Carrots, cucumbers and zucchini</li>
+  </ul>
+
+  <p>One serving is a cup of raw vegetables, such as salad greens, or half a cup cooked, such as broccoli. Fresh, frozen and canned vegetables all count, according to <a class="ref" href="https://www.canr.msu.edu/news/diabetes_meal_plans_include_favorite_foods" target="_blank" rel="noopener">Michigan State University Extension</a>, so pick whichever is easiest for you to keep at home.</p>
+
+  <p>A few vegetables are starchy, which means they have more carbs. Potatoes, corn, green peas and winter squash belong in the carb quarter of the plate instead.</p>
+
+
+  <h2 id="protein">What Counts as Protein on a Diabetic Plate?</h2>
+  <img class="content-img" src="lean-protein-foods.jpg" alt="Lean protein foods for the diabetes plate, salmon, skinless chicken, eggs, cottage cheese and tofu" width="1100" height="733" loading="lazy">
+  <p>Lean protein fills one quarter of a diabetic plate. Protein has little direct effect on blood sugar compared with carbs, as <a class="ref" href="https://fieldreport.caes.uga.edu/publications/C1364-06/" target="_blank" rel="noopener">University of Georgia Extension</a> explains.</p>
+
+  <p>The <a class="ref" href="https://professional.diabetes.org/sites/dpro/files/2024-01/plan_your_plate.pdf" target="_blank" rel="noopener">ADA's list of lean protein foods</a> includes:</p>
+  <ul>
+    <li>Fish and seafood</li>
+    <li>Skinless chicken or turkey</li>
+    <li>Eggs</li>
+    <li>Tofu</li>
+    <li>Lean beef cuts like sirloin or tenderloin, and pork loin</li>
+    <li>Low-fat cheese, cottage cheese or ricotta</li>
+  </ul>
+
+  <p>A cooked 3-ounce portion of meat or fish is about the size of a deck of cards. That's a useful check when your piece of chicken or steak looks large.</p>
+
+  <p>Beans and lentils can fill the protein quarter in a vegetarian meal. They also contain carbs, so if beans are your protein, skip or shrink the starch on the other quarter. When you shop, look for <a href="grocery-shopping-type-2-diabetes.html">lean protein picks for type 2 diabetes</a> in the meat, fish and dairy aisles.</p>
+
+
+  <h2 id="carbs">Which Carbs Go in the Last Quarter of a Diabetic Plate?</h2>
+  <img class="content-img" src="healthy-carb-foods.jpg" alt="Carb foods for the diabetes plate, brown rice, roasted sweet potato, lentils and whole grain bread" width="1100" height="733" loading="lazy">
+  <p>Carb foods fill the last quarter of a diabetic plate. They have the biggest effect on blood sugar, which is why they get the smallest share of the plate.</p>
+
+  <p>Foods that belong in the carb quarter include:</p>
+  <ul>
+    <li>Whole grains, such as brown rice, quinoa, oats and whole wheat pasta</li>
+    <li>Starchy vegetables, such as potatoes, sweet potatoes, corn and peas</li>
+    <li>Beans and lentils</li>
+    <li>Whole grain bread or tortillas</li>
+  </ul>
+
+  <p>Whole grains are a better pick than white bread, white rice and other refined grains. The ADA's nutrition guidance favors carbs that are high in fiber and minimally processed, as summarized in this <a class="ref" href="https://www.ncbi.nlm.nih.gov/books/NBK279012/" target="_blank" rel="noopener">NIH review of ADA nutrition recommendations</a>.</p>
+
+  <p>Fruit, milk and yogurt can go on the side and still count toward the carbs in your meal. A cup of cow's milk has about 12 grams of carbs. For yogurt or plant milk, check the label.</p>
+
+
+  <h2 id="drinks">What Can You Drink With a Diabetes Plate Method Meal?</h2>
+  <p>Water is the main drink with a diabetes plate method meal. Any drink with zero calories works too, because it adds no carbs to the meal.</p>
+
+  <p>The American Diabetes Association lists a few drinks that fit alongside your plate:</p>
+  <ul>
+    <li>Water, still or sparkling</li>
+    <li>Plain tea or diet tea</li>
+    <li>Coffee</li>
+    <li>Diet soda</li>
+  </ul>
+
+  <p>Regular soda, fruit drinks and sweetened coffee drinks all contain added sugar, as the <a class="ref" href="https://www.cdc.gov/healthy-weight-growth/rethink-your-drink/" target="_blank" rel="noopener">CDC's Rethink Your Drink guide</a> points out. If you have one with a meal, count it as part of your carb quarter.</p>
+
+  <h2 id="breakfast">How Do You Use the Diabetes Plate Method at Breakfast?</h2>
+  <img class="content-img" src="plate-method-breakfast.jpg" alt="An older woman eats a plate method breakfast of scrambled eggs, whole grain toast, spinach and tomatoes" width="1100" height="733" loading="lazy">
+  <p>The diabetes plate method works at breakfast with one change. If you don't usually eat vegetables in the morning, you can leave that half of the plate empty and keep the protein and carb quarters, as this <a class="ref" href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.diabetes-using-a-plate-format-to-plan-meals.aa21357" target="_blank" rel="noopener">Kaiser Permanente plate method guide</a> explains.</p>
+
+  <p>Here are three breakfasts you can make using the diabetes plate method:</p>
+  <ul>
+    <li><strong>Eggs on toast:</strong> Scrambled eggs as the protein and one slice of whole grain toast as the carb, with sautéed spinach and tomatoes if you have them.</li>
+    <li><strong>Greek yogurt and oats:</strong> A small bowl of oatmeal as the carb, with plain Greek yogurt and berries on the side. The yogurt adds protein, and it also counts toward the carbs in your meal.</li>
+    <li><strong>Veggie omelet:</strong> An omelet filled with peppers, onions and mushrooms covers both the protein and the vegetables. Add a small whole wheat tortilla or half a potato as the carb.</li>
+  </ul>
+
+  <p>Adding vegetables at breakfast is a bonus, not a rule. Even a handful of spinach in your eggs counts. For more ideas, try these <a href="quick-diabetes-friendly-breakfasts.html">quick diabetes-friendly breakfasts</a> for busy mornings.</p>
+
+
+  <h2 id="fruit-dairy">Where Do Fruit and Dairy Fit on a Diabetic Plate?</h2>
+  <p>Fruit, milk and yogurt can go on the side of a diabetic plate and still count toward the carbs in your meal. How much you have depends on your own carb needs.</p>
+
+  <p>A <a class="ref" href="https://www.uofmhealth.org/health-library/abo2803" target="_blank" rel="noopener">Michigan Medicine plate method guide</a> gives simple amounts you can use as a starting point:</p>
+  <ul>
+    <li><strong>Fruit:</strong> about half a cup, such as berries or a chopped piece of fruit</li>
+    <li><strong>Dairy:</strong> about one cup of milk or yogurt, or a dairy-free alternative</li>
+  </ul>
+
+  <p>A cup of cow's milk has about 12 grams of carbs. For yogurt or plant milk, check the label, because carb counts vary. The ADA suggests skim, 1% or other low-fat options, plain or Greek yogurt and soy milk. If you have fruit or dairy with a meal, you might shrink the carb quarter a little, since the ADA advises portioning both to manage your total carbs.</p>
+
+  <p>Healthy fats also have a place alongside the plate. A drizzle of olive oil on vegetables, a few slices of avocado or a small handful of nuts all count, and the ADA suggests these mostly liquid, unsaturated fats for cooking and topping food.</p>
+
+  
+
+  <h2 id="studies">Does the Diabetes Plate Method Lower A1C? What Studies Show</h2>
+  <p>A1C fell over six months in two groups of adults with type 2 diabetes who learned a version of the plate method. In the US trial, the drop was too small to draw a firm conclusion about how the plate method compared with general health education.</p>
+
+  <p>The first, the <a class="ref" href="https://pubmed.ncbi.nlm.nih.gov/27026388/" target="_blank" rel="noopener">Diabetes Nutrition Education Study</a>, followed 150 adults in the US. Diabetes educators taught one group carb counting and another a modified plate method, and a third group got general health education instead.</p>
+
+  <p>Here's what researchers found after six months:</p>
+  <ul>
+    <li><strong>Plate method group:</strong> A1C dropped by 0.83 percentage points.</li>
+    <li><strong>Carb counting group:</strong> A1C dropped by 0.63 percentage points.</li>
+    <li><strong>Comparison group:</strong> A1C didn't change in any meaningful way.</li>
+  </ul>
+
+  <p>The results come with a catch. Across the whole study, the gap between the plate method group and the comparison group was too small to rule out chance. <strong>The clearest benefit showed up in people who started with an A1C between 7% and 10%, whose A1C fell by 0.76 percentage points compared with the comparison group.</strong></p>
+
+  <figure>
+    <p class="fig-title">A1C Change After Six Months</p>
+    <p class="fig-sub">Drop in A1C after six months in the Diabetes Nutrition Education Study</p>
+    <svg class="chart-svg" viewBox="0 0 700 250" role="img" aria-labelledby="at ad"><title id="at">A1C change at six months</title><desc id="ad">A1C fell 0.83 points in the plate method group, 0.63 in the carb counting group and did not change meaningfully in the general education group</desc><line x1="230" y1="25" x2="230" y2="200" stroke="#E3E8E1"/><text x="230" y="222" font-family="Segoe UI, sans-serif" font-size="13" fill="#6B7A70" text-anchor="middle">0</text><line x1="330" y1="25" x2="330" y2="200" stroke="#E3E8E1"/><text x="330" y="222" font-family="Segoe UI, sans-serif" font-size="13" fill="#6B7A70" text-anchor="middle">0.25</text><line x1="430" y1="25" x2="430" y2="200" stroke="#E3E8E1"/><text x="430" y="222" font-family="Segoe UI, sans-serif" font-size="13" fill="#6B7A70" text-anchor="middle">0.5</text><line x1="530" y1="25" x2="530" y2="200" stroke="#E3E8E1"/><text x="530" y="222" font-family="Segoe UI, sans-serif" font-size="13" fill="#6B7A70" text-anchor="middle">0.75</text><line x1="630" y1="25" x2="630" y2="200" stroke="#E3E8E1"/><text x="630" y="222" font-family="Segoe UI, sans-serif" font-size="13" fill="#6B7A70" text-anchor="middle">1.0</text><text x="216" y="64" font-family="Segoe UI, sans-serif" font-size="15" fill="#22302A" text-anchor="end">Plate method</text><rect x="230" y="35" width="332.0" height="42" rx="6" fill="#2E6B4F"/><text x="572.0" y="63" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#22302A">&#8722;0.83</text><text x="216" y="122" font-family="Segoe UI, sans-serif" font-size="15" fill="#22302A" text-anchor="end">Carb counting</text><rect x="230" y="93" width="252.0" height="42" rx="6" fill="#F2A65A"/><text x="492.0" y="121" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#22302A">&#8722;0.63</text><text x="216" y="180" font-family="Segoe UI, sans-serif" font-size="15" fill="#22302A" text-anchor="end">General education</text><rect x="230" y="151" width="3" height="42" rx="6" fill="#B8C2BB"/><text x="243" y="179" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#22302A">No meaningful change</text><text x="430" y="244" font-family="Segoe UI, sans-serif" font-size="13" fill="#6B7A70" text-anchor="middle">Drop in A1C (percentage points)</text></svg>
+    <figcaption>Source, Diabetes Nutrition Education Study, Patient Education and Counseling, 2016. Across the full study, neither the plate method group nor the carb counting group differed clearly from the general education group.</figcaption>
+  </figure>
+
+  <p>The second trial, <a class="ref" href="https://pubmed.ncbi.nlm.nih.gov/35331663/" target="_blank" rel="noopener">carried out in Nanjing, China</a>, included 419 adults split between a plate group and a carb counting group. In the plate group, A1C fell by 0.7 percentage points at three months and 1.44 points at six months. It then crept back up slightly over the next six months.</p>
+
+  <p>The plate group saw other gains too. Their total and LDL cholesterol dropped by six months and stayed lower for the full year. The plate method also took less time to teach than carb counting.</p>
+
+  <div class="quick">
+    <p class="qa-label">In Summary</p>
+    <p>People who learned the plate method saw their A1C fall in the first six months, but the US trial couldn't show a clear difference from general health education, and in the Nanjing trial the drop faded over the following six months. Both trials taught the method through structured sessions, so it may work best with support and regular check-ins.</p>
+  </div>
+
+  <p>To make sense of your own results, check <a href="normal-a1c-levels.html">what a normal A1C is and what your number means</a>.</p>
+
+  <h2 id="who">Who Is the Diabetes Plate Method For, and When Do You Need Carb Counting?</h2>
+  <p>The diabetes plate method suits most people who want a simple way to eat more balanced meals. The ADA says it can help anyone who wants to learn about variety and portion sizes, including people with prediabetes.</p>
+
+  <p>The plate method is a good fit if you're in any of these groups:</p>
+  <ul>
+    <li><strong>Newly diagnosed:</strong> You want a place to start before learning more detailed meal planning.</li>
+    <li><strong>Living with prediabetes:</strong> You want to build habits that support your blood sugar and lower your chances of <a href="prediabetes-what-it-means.html">prediabetes turning into type 2 diabetes</a>.</li>
+    <li><strong>Not on mealtime insulin:</strong> You manage type 2 diabetes with lifestyle changes or tablets and don't need to match a dose to each meal.</li>
+  </ul>
+
+  <p>Carb counting matters more if you use carb grams to work out your mealtime insulin dose. <a class="ref" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4714725/" target="_blank" rel="noopener">ADA nutrition guidance</a> says people with type 1 diabetes, or type 2 diabetes on a flexible insulin plan, can improve blood sugar control by learning to count carbs to set mealtime doses, and the <a class="ref" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/" target="_blank" rel="noopener">ADA's current Standards of Care</a> recommend this education for most adults with type 1 diabetes. The plate method doesn't give you a carb number, so on its own it isn't enough for dosing.</p>
+
+  <p>The ADA also says there's no single eating plan that's right for everyone with diabetes. A registered dietitian can help you decide whether the plate method, carb counting or both make sense for you, so ask your doctor for a referral.</p>
+
+  <h2 id="start">How Can You Start Using the Diabetes Plate Method This Week?</h2>
+  <div class="tip">
+    <p>The easiest way to start is with one meal a day, usually dinner. Measure your plates, pick the one closest to 9 inches and fill half of it with a vegetable you already like before adding anything else.</p>
+
+    <p>You don't need special foods or new recipes. Most of the meals you already cook can fit the plate with small changes, like a smaller scoop of rice and a bigger side of greens. If your A1C or blood sugar readings don't move after a few months, take that to your care team. It's useful information for planning what comes next.</p>
+  </div>
+
+  <div class="quick">
+    <p class="qa-label">Key Takeaway</p>
+    <p>The diabetes plate method fills half a 9-inch plate with nonstarchy vegetables, a quarter with lean protein and a quarter with carb foods, with water to drink. In trials, A1C fell in people who learned it, though the evidence is still limited. If you use carb grams to work out your mealtime insulin dose, keep counting carbs as your care team taught you.</p>
+  </div>
+
+  <h2 id="sources">Sources</h2>
+  <ul class="refs">
+    <li><a href="https://diabetes.org/food-and-fitness/food/planning-meals/create-your-plate/" target="_blank" rel="noopener">American Diabetes Association. Create your plate.</a></li>
+    <li><a href="https://professional.diabetes.org/sites/dpro/files/2024-01/plan_your_plate.pdf" target="_blank" rel="noopener">American Diabetes Association. Nutrition for Life: Diabetes Plate Method. 2024.</a></li>
+    <li><a href="https://professional.diabetes.org/sites/dpro/files/2025-05/PE25-Plan-Your-Plate-FINAL-5-22-25.pdf" target="_blank" rel="noopener">American Diabetes Association. Plan Your Plate. 2025.</a></li>
+    <li><a href="https://professional.diabetes.org/sites/dpro/files/2023-12/nutritionfaqs.pdf" target="_blank" rel="noopener">American Diabetes Association. Nutrition FAQs. 2023.</a></li>
+    <li><a href="https://www.cdc.gov/diabetes/healthy-eating/diabetes-meal-planning.html" target="_blank" rel="noopener">Centers for Disease Control and Prevention. Diabetes meal planning.</a></li>
+    <li><a href="https://www.cdc.gov/healthy-weight-growth/rethink-your-drink/" target="_blank" rel="noopener">Centers for Disease Control and Prevention. Rethink your drink.</a></li>
+    <li><a href="https://www.canr.msu.edu/news/diabetes_meal_plans_include_favorite_foods" target="_blank" rel="noopener">Michigan State University Extension. Diabetes meal plans include favorite foods.</a></li>
+    <li><a href="https://fieldreport.caes.uga.edu/publications/C1364-06/" target="_blank" rel="noopener">University of Georgia Cooperative Extension. Eating well with diabetes (C1364-06).</a></li>
+    <li><a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.diabetes-using-a-plate-format-to-plan-meals.aa21357" target="_blank" rel="noopener">Kaiser Permanente. Diabetes: using the diabetes plate method to plan meals.</a></li>
+    <li><a href="https://www.uofmhealth.org/health-library/abo2803" target="_blank" rel="noopener">Michigan Medicine. Diabetes: how to build your plate.</a></li>
+    <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK279012/" target="_blank" rel="noopener">Endotext (NIH Bookshelf). Nutritional recommendations for individuals with diabetes.</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/27026388/" target="_blank" rel="noopener">Bowen ME, et al. The Diabetes Nutrition Education Study randomized controlled trial. Patient Education and Counseling. 2016;99(8):1368-1376.</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/35331663/" target="_blank" rel="noopener">Effectiveness of a restricted diet with a plate in patients with type 2 diabetes: a randomized controlled trial. 2022. PubMed 35331663.</a></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4714725/" target="_blank" rel="noopener">American Diabetes Association. Nutrition therapy recommendations for the management of adults with diabetes. Diabetes Care.</a></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/" target="_blank" rel="noopener">American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes, Section 9.</a></li>
+  </ul>
+
+  <p class="disclaim">This article is for general information and doesn't replace advice from your doctor, dietitian or diabetes care team. Your carb needs depend on your health, your medicines and your goals, so talk to your care team before making big changes to how you eat, especially if you take insulin.</p>
+  </article>
+</div>
+
+
+<section class="news">
+  <div class="inner">
+    <h2>One Little Win, Once a Week</h2>
+    <p>Short, practical health reading you can actually use, sent once a week. No spam, no jargon, just one small win at a time.</p>
+    <form onsubmit="return false;">
+      <input type="email" placeholder="Your email address" aria-label="Your email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer class="ui">
+  <div class="foot-social">
+    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.3-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.3 2.2-.4 1.3-.1 1.7-.1 4.9-.1zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.8-11.2a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5z"/></svg></a>
+    <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.2 9.3-.1-.8-.2-2 0-2.9.2-.8 1.3-5.3 1.3-5.3s-.3-.6-.3-1.6c0-1.5.9-2.6 1.9-2.6.9 0 1.3.7 1.3 1.5 0 .9-.6 2.2-.9 3.5-.2 1 .5 1.9 1.5 1.9 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.1-4.5 4.3 0 .9.3 1.8.7 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.1.2-.3.1-1.2-.6-2-2.3-2-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-4.9 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5.9.3 1.9.4 2.9.4 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+  </div>
+  <div class="foot-links">
+    <a href="about.html">About</a>
+    <a href="editorial-policy.html">Editorial Policy</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="foot-fine">Little Wins Health provides general education, not medical advice. Always consult a qualified healthcare professional about your own care. Some links on this site may be affiliate links, which means we could earn a commission at no extra cost to you.</p>
+  <p class="foot-fine">&copy; 2026 Little Wins Health</p>
+</footer>
+
+</body>
+</html>
